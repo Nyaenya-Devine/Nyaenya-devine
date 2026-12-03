@@ -2,7 +2,7 @@
 
 Security researcher in Nairobi working authorized bug bounty and coordinated-disclosure programs, alongside application-security and access-control engineering.
 
-I work in systems I own or that a program's scope explicitly authorizes. My projects combine attack simulation with remediation: map the trust boundary, test the control, preserve the evidence, fix the weakness and rerun the test. Findings from third-party programs stay confidential until the vendor discloses them, so the work below is what is publicly verifiable today.
+I work in systems I own or that a program's scope explicitly authorizes. My projects combine attack simulation with remediation: map the trust boundary, test the control, preserve the evidence, fix the weakness and rerun the test. Findings from third-party programs stay confidential unless the vendor discloses them; my public bug bounty record is on **[YesWeHack as SnakeBOT](https://yeswehack.com/hunters/SnakeBOT)**, and the defensive work below is what I can show in full.
 
 ## Selected work
 
